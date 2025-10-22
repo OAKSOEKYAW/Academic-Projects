@@ -1,0 +1,2434 @@
+* 
+{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/***** Nav Bar Start *****/
+.StandFlex-NavBar-Section
+{
+  background: #37b0bd;
+  width: 100%;
+  position: sticky !important;
+  top: 0;
+  z-index: 1;
+}
+
+
+.StandFlex-NavBar-Section nav
+{
+  position: relative;
+  max-width: calc(100% - 200px);
+  margin: 0 auto;
+  height: 71px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+nav .StandFlex-NavBar-Content
+{
+  display: flex;
+  align-items: center;
+}
+
+
+nav .StandFlex-NavBar-Content .StandFlex-Links
+{
+  margin-left: 84px;
+  display: flex;
+}
+
+
+.StandFlex-NavBar-Content .StandFlex-Logo a
+{
+  color: #fff;
+  font-size: 32px;
+  font-weight: 725;
+}
+
+
+.StandFlex-NavBar-Content .StandFlex-Links li
+{
+  list-style: none;
+  line-height: 69px;
+}
+
+
+.StandFlex-NavBar-Content .StandFlex-Links li a,
+.StandFlex-NavBar-Content .StandFlex-Links li label
+{
+  color: #fff;
+  font-size: 18px;
+  font-weight: 525;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+
+.StandFlex-NavBar-Content .StandFlex-Links li label
+{
+  display: none;
+}
+
+
+.StandFlex-NavBar-Content .StandFlex-Links li a:hover,
+.StandFlex-NavBar-Content .StandFlex-Links li label:hover
+{
+  background: rgb(149, 147, 147) !important;
+}
+
+.StandFlex-NavBar-Section .StandFlex-Hamburgermenu
+{
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  line-height: 71px;
+  width: 72px;
+  text-align: center;
+}
+
+
+.StandFlex-NavBar-Section .StandFlex-Hamburgermenu
+{
+  display: none;
+}
+
+
+.StandFlex-NavBar-Section input[type="checkbox"]
+{
+  display: none;
+}
+
+
+/* Dropdown Menu code start */
+.StandFlex-NavBar-Content .StandFlex-Links ul
+{
+  background: #37b0bd;
+  position: absolute;
+  top: 82px;
+  z-index: -1;
+  opacity: 0;
+  visibility: hidden;
+}
+
+
+.StandFlex-NavBar-Content .StandFlex-Links li:hover > ul
+{
+  top: 69px;
+  opacity: 1;
+  visibility: visible;
+  transition: all 0.3s ease;
+}
+
+
+.StandFlex-NavBar-Content .StandFlex-Links ul li a
+{
+  display: block;
+  width: 100%;
+  line-height: 27px;
+  border-radius: 0px!important;
+}
+
+
+.StandFlex-NavBar-Content .StandFlex-Links ul ul
+{
+  position: absolute;
+  top: 0;
+  right: calc(-100% + 8px);
+}
+
+
+.StandFlex-NavBar-Content .StandFlex-Links ul li
+{
+  position: relative;
+}
+
+
+.StandFlex-NavBar-Content .StandFlex-Links ul li:hover ul
+{
+  top: 0;
+}
+
+
+/* Responsive code start */
+@media screen and (max-width: 1250px)
+{
+  .StandFlex-NavBar-Section nav
+  {
+    max-width: 100%;
+    padding: 0 20px;
+  }
+
+  nav .StandFlex-NavBar-Content .StandFlex-Links
+  {
+    margin-left: 30px;
+  }
+
+  .StandFlex-NavBar-Content .StandFlex-Links li a
+  {
+    padding: 8px 13px;
+  }
+}
+
+
+@media screen and (max-width: 900px)
+{
+  .StandFlex-NavBar-Section .StandFlex-Hamburgermenu
+  {
+    display: block;
+  }
+  .StandFlex-NavBar-Section #show-menu:checked ~ .StandFlex-Hamburgermenu i::before
+  {
+    content: "\f00d";
+  }
+
+  nav .StandFlex-NavBar-Content .StandFlex-Links
+  {
+    background: #37b0bd;
+    display: block;
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    top: 70px;
+    left: -100%;
+    margin-left: 0;
+    max-width: 350px;
+    overflow-y: auto;
+    padding-bottom: 100px;
+    transition: all 0.3s ease;
+  }
+
+  nav #show-menu:checked ~ .StandFlex-NavBar-Content .StandFlex-Links
+  {
+    left: 0%;
+  }
+
+  .StandFlex-NavBar-Content .StandFlex-Links li
+  {
+    margin: 15px 20px;
+  }
+
+  .StandFlex-NavBar-Content .StandFlex-Links li a,
+  .StandFlex-NavBar-Content .StandFlex-Links li label
+  {
+    display: block;
+    line-height: 40px;
+    font-size: 20px;
+    padding: 8px 18px;
+    cursor: pointer;
+  }
+
+  .StandFlex-NavBar-Content .StandFlex-Links li a.StandDesk-Desktop-Link
+  {
+    display: none;
+  }
+  /* dropdown responsive code start */
+  .StandFlex-NavBar-Content .StandFlex-Links ul,
+  .StandFlex-NavBar-Content .StandFlex-Links ul ul
+  {
+    opacity: 1;
+    visibility: visible;
+    background: none;
+    max-height: 0px;
+    position: static;
+    overflow: hidden;
+  }
+
+  .StandFlex-NavBar-Content .StandFlex-Links #Show-Standdesks:checked ~ ul 
+  {
+    max-height: 100vh;
+  }
+  
+  .StandFlex-NavBar-Content .StandFlex-Links ul li
+  {
+    margin: 7px 20px;
+  }
+  .StandFlex-NavBar-Content .StandFlex-Links ul li a
+  {
+    font-size: 18px;
+    line-height: 30px;
+    border-radius: 5px!important;
+  }
+}
+
+
+@media screen and (max-width: 400px)
+{
+  .StandFlex-NavBar-Section nav
+  {
+    padding: 0 10px;
+  }
+  .StandFlex-NavBar-Content .StandFlex-Logo a
+  {
+    font-size: 27px;
+  }
+}
+
+
+/* Styles for Navigation Bar */
+.StandFlex-NavBar-Section 
+{
+  background: #37b0bd;
+  position: sticky !important;
+  top: 0;
+  z-index: 1;
+  width: 100%;
+}
+/***** Nav Bar End *****/
+
+
+
+
+
+
+
+
+
+
+/***** Home Page(index.html) Start *****/
+/* Special Offer Section */
+.StandFlex-SpecialOffer 
+{
+  background-color: #7f26f4;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 19px;
+  font-size: 18px;
+}
+
+
+.StandFlex-SpecialOfferButton 
+{
+  background-color: #3182ce;
+  color: #fff;
+  border: none;
+  padding: 7px 15px;
+  border-radius: 6px;
+  display: inline-block;
+  width: auto;
+  cursor: pointer;
+}
+
+
+.StandFlex-SpecialOfferButton:hover 
+{
+  background-color: #2b6cb0;
+}
+
+
+/* HomePageIntro Section */
+.StandFlex-HomePageIntro 
+{
+  background-color: #f7fafc;
+  color: #1a202c;
+  padding: 21px;
+}
+
+
+.StandFlex-HomePageIntro-Content 
+{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.StandFlex-HomePageIntro-Text 
+{
+  display: flex;
+  align-items: flex-start;
+  text-align: left;
+  flex-direction: column;
+  max-width: 50%;
+  padding: 11px;
+}
+
+
+.StandFlex-HomePageIntro-Text h1 
+{
+  display: flex;
+  align-items: flex-start;
+  text-align: left;
+  flex-direction: column;
+  font-size: 2rem;
+  margin-bottom: 11px;
+}
+
+
+.StandFlex-HomePageIntro-Text p 
+{
+  font-size: 1.2rem;
+  margin-bottom: 19px;
+}
+
+
+.StandFlex-ExploreButton 
+{
+  background-color: #38a169;
+  color: #fff;
+  padding: 11px 19px;
+  border: none;
+  border-radius: 4px;
+  display: inline-block;
+  width: auto;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+
+.StandFlex-ExploreButton:hover 
+{
+  background-color: #2f855a;
+}
+
+
+.StandFlex-HomePageIntro-Image 
+{
+  padding: 11px;
+  flex: 1 1 40%;
+}
+
+
+.StandFlex-HomePageIntro-Image img 
+{
+  max-width: 100%;
+  height: auto;
+  border-radius: 9px;
+}
+
+
+/* Pop Up */
+.StandFlex-PopUp
+{
+  position: fixed;
+  padding: 11px;
+  max-width: 500px;
+  border-radius: 0.5em;
+  top: 50%;
+  left: 50%;
+  color: white;
+  transform: translate(-50%, -50%);
+  background-color: rgb(21, 21, 21);
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity .5s, visibility 0s linear .5s;
+  z-index: 1;
+}
+
+
+.StandFlex-PopUp:target 
+{
+  visibility: visible;
+  opacity: 1;
+  transition-delay: 0s;
+}
+
+
+p .StandFlex-PopUpText
+{
+  margin-top: 29px;
+}
+
+
+.StandFlex-PopUp .Close 
+{
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  padding: 5px;
+  color: white;
+  transition: color .3s;
+  font-size: 2em;
+  line-height: 1.5;
+  font-weight: 700;
+}
+
+
+.Special-Offer-Text
+{
+  color: red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.ClickHereButton
+{
+  padding: 13px;
+  background-color: #1da1f2;
+}
+
+.StandFlex-PopUp .Close:hover 
+{
+  color: #f00;
+}
+
+
+.StandFlex-PopUpClose
+{
+  background-color: rgba(0,0,0,.7);
+  cursor: default;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .5s, visibility 0s linear .5s;
+}
+
+
+.StandFlex-PopUp:target + .StandFlex-PopUpClose
+{
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+
+/* Responsive Adjustments */
+@media screen and (max-width: 768px) 
+{
+  .StandFlex-HomePageIntro-Text 
+  {
+      max-width: 100%;
+      text-align: center;
+  }
+
+  .StandFlex-HomePageIntro-Image 
+  {
+      flex: 1 1 100%;
+      text-align: center;
+  }
+}
+
+
+/* Animation SearchBox */
+.StandFlex-SearchBoxContainer
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100px;
+}
+
+.StandFlex-Box
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 49px;
+  padding: 11px 19px;
+  border-radius: 29px;
+  box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+
+
+.StandFlex-Box input
+{
+  font-weight: 525;
+  width: 0;
+  transition: 0.8s;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  font-size: 18px;
+}
+
+
+.StandFlex-Box:hover input
+{
+  width: 225px;
+}
+
+
+@media(max-width:500px) 
+{
+  .box:hover input 
+  {
+    width: 200px;
+  }
+
+  .box input 
+  {
+    font-size: 12px;
+  }
+
+  .box img 
+  {
+    width: 20px;
+    margin-left: 10px;
+  }
+}
+
+@media(max-width:380px) 
+{
+  .box:hover input 
+  {
+    width: 160px;
+  }
+}
+
+
+/* Best Sellers (Cards Section) */
+.StandFlex-Cards-Section 
+{
+  text-align: center;
+  padding: 59px 21px; /* Increased top and bottom padding */
+}
+
+
+.StandFlex-Cards-Section h2 
+{
+  color: #333;
+  font-size: 2rem;
+  margin-bottom: 42px; /* Increased margin for more noticeable spacing */
+}
+
+
+.StandFlex-CardContainer
+ {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 0 19px;
+  gap: 39px; /* Increased gap between Cards */
+}
+
+
+.StandFlex-Card 
+{
+  background-color: #fff;
+  border-radius: 11px;
+  width: 30%;
+  transition: transform 0.3s ease-in-out;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 19px; /* Added margin bottom for more spacing between rows of Cards */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.StandFlex-CardImage 
+{
+  height: 350px; /* Fixed height to ensure all images are the same size */
+  overflow: hidden;
+}
+
+
+.StandFlex-CardImage img 
+{
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures images cover the area without distortion */
+  transition: transform 0.3s ease-in-out;
+}
+
+
+.StandFlex-Card:hover .StandFlex-CardImage img 
+{
+  transform: scale(1.05);
+}
+
+
+.StandFlex-CardInformations 
+{
+  padding: 22px;
+  text-align: left;
+}
+
+
+.StandFlex-Card h3 
+{
+  color: #333;
+  font-size: 1.2rem;
+  margin: 12px 0;
+}
+
+
+.StandFlex-Card .StandFlex-FeaturedDesksPrices 
+{
+  color: #e53e3e;
+  font-weight: bold;
+  margin-bottom: 16px;
+  font-size: 1.4rem;
+}
+
+
+.StandFlex-Card .StandFlex-FeaturedDesksDescription 
+{
+  color: #4a5568;
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+
+
+.StandFlex-Card .StandFlex-FeaturedDesks-ViewDetailButton 
+{
+  background-color: #38a169;
+  color: white;
+  padding: 9px 19px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+  cursor: pointer
+}
+
+
+.StandFlex-Card .StandFlex-FeaturedDesks-ViewDetailButton:hover 
+{
+  background-color: #2f855a;
+}
+
+
+/* Hover effect for StandFlex-Card */
+.StandFlex-Card:hover 
+{
+  transform: translateY(-10px);
+}
+
+
+/* Responsive Design for Cards */
+@media screen and (max-width: 1024px) 
+{
+  .StandFlex-Card 
+  {
+    width: 45%; /* Adjust width on medium screens */
+  }
+}
+
+
+@media screen and (max-width: 768px) 
+{
+  .StandFlex-Card 
+  {
+    width: 100%; /* Full width for mobile screens */
+  }
+}
+
+
+@media screen and (max-width: 480px) 
+{
+  .StandFlex-SpecialOffer 
+  {
+    font-size: 14px;
+  }
+
+  .StandFlex-SpecialOfferButton 
+  {
+    padding: 5px 9px;
+  }
+  
+  .StandFlex-Cards-Section h2 
+  {
+    font-size: 1.5rem;
+  }
+  .StandFlex-CardInformations h3 
+  {
+    font-size: 1.4rem;
+  }
+  .StandFlex-Card .StandFlex-FeaturedDesksPrices 
+  {
+    font-size: 1.2rem;
+  }
+}
+
+/* New Arrivals */
+.StandFlex-NewArrivals-Section 
+{
+  padding: 33px 23px;
+  text-align: center;
+}
+
+.StandFlex-NewArrivals-Title 
+{
+  color: #333;
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 32px;
+}
+
+/* New Arrivals Desks Card Container */
+.StandFlex-NewArrivalsCardContainer 
+{
+  display: grid;
+  justify-items: center;
+  grid-template-columns: repeat(5, 1fr); /* Default to 5 cards in a row */
+  padding: 0 20px;
+  margin-bottom: 32px;
+  gap: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Individual Standing Desks Card Styling */
+.StandFlex-NewArrivalsCardImage 
+{
+  background-color: #fff;
+  width: 100%;
+  max-width: 250px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease-in-out;
+  height: 100%; /* Ensure cards have the same height */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.StandFlex-NewArrivalsCardImage:hover 
+{
+  transform: translateY(-10px);
+}
+
+/* Card Image */
+.StandFlex-NewArrivalsCardImage img 
+{
+  width: 100%;
+  height: 198px; /* Uniform image height */
+  object-fit: cover;
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* Card Info */
+.StandFlex-NewArrivalsCardInfo 
+{
+  padding: 14px;
+  flex-grow: 1; /* Allows uniform spacing */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.StandFlex-NewArrivalsCardInfo h3 
+{
+  color: #333;
+  margin-bottom: 9px;
+  text-align: center;
+  font-size: 18px;
+  height: 38px; /* Fixed height for consistent alignment */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.StandFlex-NewArrivalsCardInfo p 
+{
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 9px;
+  height: 38px; /* Fixed height for descriptions */
+  overflow: hidden;
+  text-align: center;
+}
+
+.StandFlex-NewArrivalsCardInfo .StandFlex-NewArrivalsPrice 
+{
+  color: #37b0bd;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Add to Cart Button */
+.StandFlex-NewArrivalsCardInfo .StandFlex-NewArrivals-AddToCartButton 
+{
+  background-color: #37b0bd;
+  color: #fff;
+  padding: 11px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: auto; /* Push the button to the bottom */
+  border: none;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.StandFlex-NewArrivalsCardInfo .StandFlex-NewArrivals-AddToCartButton:hover 
+{
+  background-color: #28a19d;
+}
+
+/* Responsive Design for Mobile Devices */
+@media screen and (max-width: 1024px) 
+{
+  .StandFlex-NewArrivalsCardContainer 
+  {
+    grid-template-columns: repeat(4, 1fr); /* 4 cards on Laptop Size */
+  }
+}
+
+@media screen and (max-width: 768px) 
+{
+  .StandFlex-NewArrivalsCardContainer 
+  {
+    grid-template-columns: repeat(3, 1fr); /* 3 cards on Tablet Size */
+  }
+}
+
+@media screen and (max-width: 480px) 
+{
+  .StandFlex-NewArrivalsCardContainer 
+  {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards on Mobile Size */
+  }
+}
+
+
+/* Image Slider */
+.StandFlex-ImageSlider
+{
+  margin-top: 38px;
+  height: 599px;
+}
+
+
+.StandFlex-ImageSlideBox
+{
+  width: 100%;
+  display: flex;
+  animation: slide 16s infinite;
+}
+
+
+.StandFlex-ImageSlideContainer
+{
+  width: 76%;
+  left: 12%;
+  position: absolute;
+  overflow: hidden
+}
+
+
+.StandFlex-ImageSlideBox img
+{
+  width: 50%;
+  padding: 9px;
+}
+
+
+.InvisibleHeading
+{
+  display: none;
+}
+
+
+@keyframes slide
+{
+  0%
+  {
+    transform: translateX(0);
+  }
+  16%
+  {
+    transform: translateX(-100%);
+  }
+  33%
+  {
+    transform: translateX(-200%);
+  }
+  50%
+  {
+    transform: translateX(-300%);
+  }
+  66%
+  {
+    transform: translateX(-400%);
+  }
+  83%
+  {
+    transform: translateX(-500%);
+  }
+  100%
+  {
+    transform: translateX(0);
+  }
+}
+/***** Home Page(index.html) End *****/
+
+
+
+
+
+
+
+
+
+
+/***** Contact Us Page Start *****/
+/* Container */
+.StandFlex-ContactPage-container
+{
+  max-width: 1225px;
+  margin: auto;
+  padding: 21px;
+}
+
+
+/* Intro Section */
+.StandFlex-ContactPage-IntroText 
+{
+  text-align: center;
+  margin-bottom: 44px;
+}
+
+
+.StandFlex-ContactPage-IntroText h1 
+{
+  color: black;
+  font-size: 2.5em;
+}
+
+
+.StandFlex-ContactPage-IntroText p 
+{
+  color: black;
+}
+
+
+/* Content Section */
+.StandFlex-NavBar-Content 
+{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+
+.StandFlex-Contact-Form 
+{
+  background: #3232328a;
+  border: 1px solid white;
+  padding: 21px;
+  border-radius: 11px;
+  flex: 1;
+  transition: 0.5s;
+}
+
+
+.StandFlex-Contact-Form:hover 
+{
+  background-color: #559286;
+  transition: 0.5s;
+}
+
+
+.StandFlex-Contact-Form h2 
+{
+  color: white;
+  margin-bottom: 13px;
+}
+
+
+form label 
+{
+  color: white;
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+
+form input, form textarea, .StandFlex-ContactSubmitButton
+{
+  width: 100%;
+  padding: 9px;
+  margin-bottom: 14px;
+  border: 2px solid white;
+  border-radius: 11px;
+}
+
+
+form textarea 
+{
+  resize: none;
+}
+
+
+.StandFlex-ContactSubmitButton
+{
+  background-color: #344fea;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+
+.StandFlex-ContactSubmitButton:hover 
+{
+  background-color: #292a2a;
+}
+
+
+/* Right Section (Address & Location) */
+.StandFlex-Right-Section 
+{
+  display: flex;
+  flex: 0.5;
+  flex-direction: column;
+  gap: 19px;
+}
+
+
+.StandFlex-Address-Card 
+{
+  background: #3232328a;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 19px;
+  transition: 0.5s;
+}
+
+
+.StandFlex-Address-Card:hover 
+{
+  background-color: #559286;
+  transition: 0.5s;
+}
+
+
+.StandFlex-Address-Card h2 
+{
+  color: white;
+  margin-bottom: 14px;
+}
+
+
+.StandFlex-Address-Card p 
+{
+  color: white;
+  margin-bottom: 11px;
+}
+
+
+.StandFlex-Address-Card a 
+{
+  text-decoration: none;
+}
+
+
+.StandFlex-Address-Card .StandFlex-social-media-Contact 
+{
+  display: flex;
+  gap: 9px;
+  margin-top: 14px;
+}
+
+
+.StandFlex-Address-Card .StandFlex-Icon 
+{
+  color: #fff;
+  padding: 11px 14px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+
+.StandFlex-Icon.facebook  { background: #3b5998; }
+.StandFlex-Icon.twitter   { background: #1da1f2; }
+.StandFlex-Icon.instagram { background: #c32aa3; }
+
+
+/* Location */
+.StandFlex-Location
+{
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  flex: 1;
+  overflow: hidden;
+}
+
+
+.Map
+{
+  width: 100%;
+  height: 100%;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) 
+{
+  .StandFlex-NavBar-Content 
+  {
+      flex-direction: column;
+  }
+
+  .StandFlex-Right-Section 
+  {
+      flex-direction: column;
+  }
+}
+/***** Contact Us Page End *****/
+
+
+
+
+
+
+
+
+
+
+/***** Basket Page Start *****/
+h1 
+{
+  color: black;
+  text-align: center;
+  margin: 21px;
+  font-size: 2rem;
+}
+
+
+.StandFlex-Card-Container 
+{
+  background-color: white;
+  margin: 0 auto;
+  padding: 22px;
+  width: 100%;
+  max-width: 1225px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.StandFlex-Products-Container 
+{
+  background-color: #fff;
+  border-bottom: 2px solid black;
+  display: flex;
+  justify-content: space-between;
+  padding: 22px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.8);
+} 
+
+
+.StandFlex-Individual-Product 
+{
+  height: 100%;
+  width: 155px;
+  position: relative;
+}
+
+
+.StandFlex-Individual-Product img 
+{
+  width: 30vw;
+  height: 40vh;
+  object-fit: cover; 
+}
+
+
+.StandFlex-Purchased-Product
+{
+  flex: 1;
+  padding-left: 301px;
+}
+
+
+.StandFlex-Purchased-Product-Row 
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 9px;
+}
+
+
+.StandFlex-Purchased-Product-Row span 
+{
+  color: #000000;
+  font-size: 1rem;
+}
+
+
+.StandFlex-Quantity-Control-Buttons 
+{
+  display: flex;
+  align-items: center;
+}
+
+
+.StandFlex-Quantity-Control-Buttons button 
+{
+  background-color: #83b3e4;
+  border: 1px solid white;
+  padding: 4px 11px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+
+.StandFlex-Quantity-Control-Buttons button:hover 
+{
+  background-color: #ddd;
+}
+
+
+.StandFlex-Quantity-Input 
+{
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  text-align: center;
+  width: 59px;
+  padding: 6px;
+  margin: 0 11px;
+  font-size: 1.2rem;
+}
+
+
+.StandFlex-Product-Unit-Price, .StandFlex-Product-Total-Price 
+{
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+
+.StandFlex-TotalPrice-Section 
+{
+  background-color: #4c4f4e23;
+  border: 1px solid #100f0f;
+  font-weight: bold;
+  text-align: right;
+  padding: 21px;
+  font-size: 1.2rem;
+}
+
+
+.grand-total 
+{
+  color: #2ecc71;
+  font-weight: bold;
+}
+
+
+/* Checkout Button */
+.StandFlex-Checkout-Button 
+{
+  margin-top: 33px;
+  text-align: center;
+}
+
+
+.StandFlex-Checkout-Button button 
+{
+  background-color: #3498db;
+  color: white;
+  border-radius: 6px;
+  padding: 14px 33px;
+  font-size: 1.2rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+
+.StandFlex-Checkout-Button button:hover 
+{
+  background-color: #2980b9;
+}
+
+
+/* Responsive Design */
+@media (max-width: 900px) 
+{
+  .StandFlex-Products-Container 
+  {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .StandFlex-Individual-Product 
+  {
+    width: 100%;
+    height: auto; /* Auto Adjust image height for smaller screens */
+  }
+
+  .StandFlex-Individual-Product img 
+  {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image covers the container */
+  }
+
+  .StandFlex-Purchased-Product
+  {
+    margin-top: 20px;
+    padding: 0;
+  }
+
+  .StandFlex-Purchased-Product-Row 
+  {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .StandFlex-Quantity-Input 
+  {
+    width: 80px;
+  }
+
+  .StandFlex-TotalPrice-Section 
+  {
+    text-align: left;
+  }
+
+  .StandFlex-Checkout-Button button 
+  {
+    width: 100%;
+  }
+}
+/***** Basket Page End *****/
+
+
+
+
+
+
+
+
+
+
+/***** Affordable Standing Desks Start *****/
+.Affordable-StandFlex-NewArrivals-Section 
+{
+  padding: 33px 22px;
+  text-align: center;
+}
+
+
+.Affordable-StandFlex-NewArrivals-Title 
+{
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 31px;
+  color: #333;
+}
+
+
+/* Affordable Standing Desks Card Container */
+.Affordable-StandFlex-NewArrivalsCardContainer 
+{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* Default to 5 cards in a row */
+  gap: 21px;
+  justify-items: center;
+  padding: 0 21px;
+  margin-bottom: 32px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+/* Individual Standing Desks Card Styling */
+.Affordable-StandFlex-NewArrivalsCardImage 
+{
+  width: 100%; /* Ensure cards take up full available width in grid */
+  max-width: 250px; /* Maximum width per card */
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background-color: #fff;
+  transition: transform 0.3s ease-in-out;
+}
+
+
+.Affordable-StandFlex-NewArrivalsCardImage:hover 
+{
+  transform: translateY(-10px);
+}
+
+
+/* Card Image */
+.Affordable-StandFlex-NewArrivalsCardImage img 
+{
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: opacity 0.3s ease-in-out;
+}
+
+
+/* Card Info */
+.Affordable-StandFlex-NewArrivalsCardInfo 
+{
+  padding: 15px;
+}
+
+.Affordable-StandFlex-NewArrivalsCardInfo h3 
+{
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 11px;
+}
+
+.Affordable-StandFlex-NewArrivalsCardInfo p 
+{
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 11px;
+}
+
+.Affordable-StandFlex-NewArrivalsCardInfo .Affordable-StandFlex-NewArrivalsPrice 
+{
+  font-size: 16px;
+  font-weight: bold;
+  color: #37b0bd;
+  margin-bottom: 16px;
+}
+
+
+.Affordable-StandFlex-NewArrivalsCardInfo .Affordable-StandFlex-NewArrivals-AddToCartButton 
+{
+  background-color: #37b0bd;
+  color: #fff;
+  padding: 9px;
+  border: none;
+  border-radius: 4px;
+  width: 100%;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+
+.Affordable-StandFlex-NewArrivalsCardInfo .Affordable-StandFlex-NewArrivals-AddToCartButton:hover 
+{
+  background-color: #28a19d;
+}
+
+
+/* Responsive Design for Mobile Devices */
+@media screen and (max-width: 1024px) 
+{
+  .Affordable-StandFlex-NewArrivalsCardContainer 
+  {
+    grid-template-columns: repeat(4, 1fr); /* 4 cards on Laptop Size */
+  }
+}
+
+
+@media screen and (max-width: 768px) 
+{
+  .Affordable-StandFlex-NewArrivalsCardContainer 
+  {
+    grid-template-columns: repeat(3, 1fr); /* 3 cards on Tablet Size */
+  }
+}
+
+
+@media screen and (max-width: 480px) 
+{
+  .Affordable-StandFlex-NewArrivalsCardContainer 
+  {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards on Mobile Size */
+  }
+}
+/***** Affordable Standing Desks End *****/
+
+
+
+
+
+
+
+
+
+
+/***** Premium Standing Desks Start *****/
+.Premium-StandFlex-NewArrivals-Section 
+{
+  padding: 33px 22px;
+  text-align: center;
+}
+
+.Premium-StandFlex-NewArrivals-Title 
+{
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 31px;
+  color: #333;
+}
+
+/* Premium Standing Desks Card Container */
+.Premium-StandFlex-NewArrivalsCardContainer 
+{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* Default to 5 cards in a row */
+  gap: 21px;
+  justify-items: center;
+  padding: 0 22px;
+  margin-bottom: 33px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Individual Standing Desks Card Styling */
+.Premium-StandFlex-NewArrivalsCardImage 
+{
+  width: 100%;
+  max-width: 250px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background-color: #fff;
+  transition: transform 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%; /* Ensure cards have the same height */
+}
+
+.Premium-StandFlex-NewArrivalsCardImage:hover 
+{
+  transform: translateY(-10px);
+}
+
+/* Card Image */
+.Premium-StandFlex-NewArrivalsCardImage img 
+{
+  width: 100%;
+  height: 200px; /* Uniform image height */
+  object-fit: cover;
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* Card Info */
+.Premium-StandFlex-NewArrivalsCardInfo 
+{
+  padding: 15px;
+  flex-grow: 1; /* Allows uniform spacing */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.Premium-StandFlex-NewArrivalsCardInfo h3 
+{
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 11px;
+  text-align: center;
+  height: 41px; /* Fixed height for consistent alignment */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.Premium-StandFlex-NewArrivalsCardInfo p 
+{
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 12px;
+  height: 43px; /* Fixed height for descriptions */
+  overflow: hidden;
+  text-align: center;
+}
+
+.Premium-StandFlex-NewArrivalsCardInfo .Premium-StandFlex-NewArrivalsPrice 
+{
+  font-size: 15px;
+  font-weight: bold;
+  color: #37b0bd;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Add to Cart Button */
+.Premium-StandFlex-NewArrivalsCardInfo .Premium-StandFlex-NewArrivals-AddToCartButton 
+{
+  background-color: #37b0bd;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  width: 100%;
+  cursor: pointer;
+  font-size: 13px;
+  margin-top: auto; /* Push the button to the bottom */
+}
+
+.Premium-StandFlex-NewArrivalsCardInfo .Premium-StandFlex-NewArrivals-AddToCartButton:hover 
+{
+  background-color: #28a19d;
+}
+
+/* Responsive Design for Mobile Devices */
+@media screen and (max-width: 1024px) 
+{
+  .Premium-StandFlex-NewArrivalsCardContainer 
+  {
+    grid-template-columns: repeat(4, 1fr); /* 4 cards on Laptop Size */
+  }
+}
+
+@media screen and (max-width: 768px) 
+{
+  .Premium-StandFlex-NewArrivalsCardContainer 
+  {
+    grid-template-columns: repeat(3, 1fr); /* 3 cards on Tablet Size */
+  }
+}
+
+@media screen and (max-width: 480px) 
+{
+  .Premium-StandFlex-NewArrivalsCardContainer 
+  {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards on Mobile Size */
+  }
+}
+/***** Premium Standing Desks End *****/
+
+
+
+
+
+
+
+
+
+
+/***** About Us Start *****/
+.StandFlex-AboutUs-MainHeading 
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 19px auto;
+  width: 90%;
+}
+
+
+.StandFlex-AboutUs-MainHeading h1 
+{
+  color: rgb(60, 164, 164);
+  margin-bottom: 24px;
+  font-size: 49px;
+  position: relative;
+}
+
+
+.StandFlex-AboutUs-MainHeading h1::after 
+{
+  background-color: cyan;
+  content: "";
+  width: 100%;
+  height: 3px;
+  display: block;
+  margin: 0 auto;
+  position: absolute;
+}
+
+
+.StandFlex-AboutUs-MainHeading p 
+{
+  color: black;
+  margin-bottom: 34px;
+  font-size: 16px;
+}
+
+
+.StandFlex-AboutUsContent-Container 
+{
+  width: 89%;
+  margin: 0 auto;
+  padding: 9px 19px;
+}
+
+
+.about 
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+
+.AboutUsSocialMediaICON
+{
+  list-style: none;
+}
+
+.StandFlex-AboutUsImage 
+{
+  flex: 1;
+  margin-right: 39px;
+  overflow: hidden;
+}
+
+
+.StandFlex-AboutUsImage img 
+{
+  max-width: 100%;
+  height: auto;
+  display: block;
+  transition: 0.5s ease-in;
+}
+
+
+.StandFlex-AboutUsImage img:hover 
+{
+  transform: scale(1.1);
+}
+
+
+.StandFlex-WhyChooseUs 
+{
+  flex: 1;
+}
+
+
+.StandFlex-WhyChooseUs h2 
+{
+  color: cyan;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+
+.StandFlex-WhyChooseUs p 
+{
+  color: black;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+
+@media(max-width:800px) 
+{
+  .StandFlex-AboutUs-MainHeading 
+  {
+    padding: 0 19px;
+  }
+
+  .StandFlex-AboutUs-MainHeading h1 
+  {
+    font-size: 35px;
+  }
+
+  .heading p 
+  {
+    font-size: 16px;
+    margin-bottom: 0;
+  }
+
+  .StandFlex-AboutUsContent-Container 
+  {
+    padding: 0;
+  }
+
+  .about 
+  {
+    padding: 19px;
+    flex-direction: column;
+  }
+
+  .StandFlex-AboutUsImage
+  {
+    margin-right: 0;
+    margin-bottom: 19px;
+  }
+
+  .StandFlex-WhyChooseUs p 
+  {
+    padding: 0;
+    font-size: 15px;
+  }
+}
+
+
+/* Profile Card of Founders */
+.StandFlexFounders-Heading  
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 19px auto;
+  margin-top: 80px;
+  width: 90%;
+}
+
+
+.StandFlexFounders-Heading  h1 
+{
+  color: rgb(60, 164, 164);
+  margin-bottom: 23px;
+  font-size: 47px;
+  position: relative;
+}
+
+
+.StandFlexFounders-Heading  h1::after 
+{
+  background-color: cyan;
+  content: "";
+  display: block;
+  width: 100%;
+  height: 3px;
+  margin: 0 auto;
+  position: absolute;
+}
+
+
+.StandFlexFounders-Heading p
+{
+  font-size: 32px;
+}
+
+
+::selection 
+{
+  background: #1cc7d0;
+  color: #fff;
+}
+
+
+.StandFlex-CardContainerForFounders 
+{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+
+.StandFlexFounders-ProfileCard 
+{
+  height: 344px;
+  width: 322px;
+  position: relative;
+  transform-style: preserve-3d;
+  perspective: 1000px;
+  margin: 0 auto;
+}
+
+
+.StandFlexFounders-ProfileCard .ProfileCard 
+{
+  background: #fff;
+  border-radius: 10px;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  padding: 4px;
+  transform: translateY(-5%);
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+  box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.StandFlexFounders-ProfileCard:hover > .Front-Side 
+{
+  transform: rotateY(-180deg);
+}
+
+
+.StandFlexFounders-ProfileCard .ProfileCard img 
+{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+
+.StandFlexFounders-ProfileCard .Back-Side 
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: column;
+  transform: rotateY(180deg);
+}
+
+
+.StandFlexFounders-ProfileCard:hover > .Back-Side 
+{
+  transform: rotateY(0deg);
+}
+
+
+.StandFlexFounders-ProfileCard .Back-Side img 
+{
+  height: 199px;
+  width: 201px;
+  padding: 6px;
+  border-radius: 50%;
+}
+
+
+.StandFlexFounders-ProfileCard .Back-Side ul a img 
+{
+  height: 35px;
+  width: 35px;
+  padding: 5px;
+  border-radius: 50%;
+}
+
+
+.StandFlexFounders-ProfileCard .Back-Side .FoundersInfo 
+{
+  text-align: center;
+}
+
+
+.Back-Side .FoundersInfo .AboutFounders 
+{
+  font-size: 30px;
+  font-weight: 500;
+}
+
+
+.Back-Side ul 
+{
+  display: flex;
+}
+
+
+.Back-Side ul a 
+{
+  color: #fff;
+  display: block;
+  height: 41px;
+  width: 41px;
+  text-align: center;
+  margin: 0 5px;
+  line-height: 38px;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  background: linear-gradient(375deg, #1cc7d0, #2ede98);
+  transition: all 0.5s ease;
+}
+
+
+.Back-Side ul a:hover 
+{
+  color: #1cc7d0;
+  border-color: #1cc7d0;
+  background: linear-gradient(375deg, transparent, transparent);
+}
+
+
+@media (max-width: 768px) 
+{
+  .StandFlex-CardContainerForFounders 
+  {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .StandFlexFounders-ProfileCard 
+  {
+    width: 250px;
+    height: 350px;
+  }
+}
+/***** About Us End *****/
+
+
+
+
+
+
+
+
+
+
+/***** Health Benefits Page Start *****/
+/* General Styles */
+.StandFlex-HealthBenefitsContainer 
+{
+  background-color: #f4f4f4;
+  max-width: 1225px;
+  margin: 0 auto;
+  padding: 20px;
+}
+  
+
+.StandFlex-HealthBenefits-IntroHeader 
+{
+  margin-bottom: 29px;
+  color: #333333;
+  text-align: center;
+  font-size: 2.4rem;
+  text-transform: uppercase;
+}
+  
+
+/* Health Benefit Section Styles */
+.StandFlex-AboutHealthBenefits-Section 
+{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 21px;
+}
+  
+
+.StandFlex-HealthBenefits-Card 
+{
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 9px;
+  padding: 19px;
+  flex: 1 1 calc(30% - 21px);
+  box-shadow: 0 5px 7px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.4s ease;
+}
+  
+
+.StandFlex-HealthBenefits-Card:hover 
+{
+  transform: translateY(-10px);
+  box-shadow: 0 5px 19px rgba(0, 0, 0, 0.2);
+}
+  
+
+.StandFlex-HealthBenefits-Card h2 
+{
+  color: #5a9;
+  font-size: 1.7rem;
+  margin-bottom: 10px;
+}
+  
+
+.StandFlex-HealthBenefits-Card p 
+{
+  color: #555555;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+  
+
+/* Media Section */
+.StandFlex-YTVD-Audio 
+{
+  margin-top: 39px;
+}
+  
+
+.StandFlex-YTVD-Audio h2 
+{
+  color: #333333;
+  font-size: 1.7rem;
+  margin-bottom: 21px;
+}
+
+  
+.StandFlex-YTVD-Audio iframe
+{
+  border: 0;
+  width: 100%;
+  height: 412px;
+  border: none;
+  border-radius: 9px;
+}
+
+  
+.StandFlex-YTVD-Audio audio 
+{
+  width: 100%;
+  border: none;
+  margin-top: 11px;
+}
+
+  
+/* Animations */
+@keyframes fadeIn 
+{
+  from 
+  {
+    opacity: 0;
+  }
+  to 
+  {
+    opacity: 1;
+  }
+}
+
+  
+.StandFlex-HealthBenefits-Card 
+{
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+  
+.StandFlex-YTVD-Audio iframe,
+.StandFlex-YTVD-Audio audio 
+{
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) 
+{
+  .StandFlex-HealthBenefits-Card 
+  {
+    flex: 1 1 calc(100% - 21px);
+  }
+  .StandFlex-YTVD-Audio iframe 
+  {
+    height: 260px;
+  }
+}
+/* Health Benefits Page End */
+
+
+
+
+
+
+
+
+
+
+/***** Footer Start *****/
+footer
+{
+  background: #37b0bd;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  position: relative;
+}
+
+
+footer .StandFlex-TheWholeFooterSection
+{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1350px;
+  margin: auto;
+  padding: 18px;
+}
+
+
+footer .StandFlex-TheWholeFooterSection p,a
+{
+  color: #fff;
+}
+
+
+footer .StandFlex-TheWholeFooterSection .Box
+{
+  width: 33%;
+  transition: all 0.4s ease;
+}
+
+
+footer .StandFlex-TheWholeFooterSection .StandFlex-FooterTopic
+{
+  color: #fff;
+  font-size: 20px;
+  font-weight: 598;
+  margin-bottom: 16px;
+}
+
+
+footer .StandFlex-TheWholeFooterSection p
+{
+  text-align: justify;
+}
+
+
+footer .StandFlex-TheWholeFooterSection .StandFlex-ContactUs-Section .StandFlex-FooterTopic
+{
+  margin: 24px 0 5px 0;
+}
+
+
+footer .StandFlex-TheWholeFooterSection .StandFlex-ContactUs-Section img
+{
+  height: 29px;
+  width: 44px;
+  padding-right: 16px;
+}
+
+
+footer .StandFlex-TheWholeFooterSection .FooterMiddle
+{
+  padding-left: 80px;
+}
+
+
+footer .StandFlex-TheWholeFooterSection .FooterMiddle a
+{
+  line-height: 32px;
+}
+
+
+footer .StandFlex-TheWholeFooterSection .FooterRight input[type="text"]
+{
+  background: #000;
+  color: #d9d9d9;
+  height: 44px;
+  width: 100%;
+  outline: none;
+  border-radius: 4px;
+  padding-left: 9px;
+  font-size: 17px;
+  border: 2px solid #222222;
+}
+
+
+footer .StandFlex-TheWholeFooterSection .FooterRight input[type="submit"]
+{
+  color: #d9d9d9;
+  background: #eb2f06;
+  height: 40px;
+  width: 100%;
+  font-size: 18px;
+  outline: none;
+  border-radius: 4px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  margin-top: 12px;
+  border: 2px solid #eb2f06;
+  transition: all 0.3s ease-in-out;
+}
+
+
+.StandFlex-TheWholeFooterSection .FooterRight input[type="submit"]:hover
+{
+  background: none;
+  color:  #eb2f06;
+}
+
+
+footer .StandFlex-TheWholeFooterSection .SocialMediaIcons a img
+{
+  display: inline-block;
+  text-align: center;
+  font-size: 16px;
+  height: 44px;
+  width: 44px;
+  line-height: 43px;
+  border-radius: 20px;
+  border: 2px solid #222222;
+  margin: 30px 5px 0 0;
+  transition: all 0.3s ease;
+}
+
+
+.StandFlex-TheWholeFooterSection .SocialMediaIcons a img:hover
+{
+  border-color: #eb2f06;
+}
+
+
+footer .StandFlex-Copyright
+{
+  color: #d9d9d9;
+  padding: 0 39px 5px 0;
+  width: 100%;
+  text-align: right;
+}
+
+
+footer .StandFlex-Copyright a
+{
+  color: #eb2f06;
+}
+
+
+footer a
+{
+  transition: all 0.3s ease;
+}
+
+
+footer a:hover
+{
+  color: #eb2f06;
+}
+
+
+@media (max-width:1100px) 
+{
+  footer .StandFlex-TheWholeFooterSection .FooterMiddle
+  {
+    padding-left: 50px;
+  }
+}
+
+
+@media (max-width:950px)
+{
+  footer .StandFlex-TheWholeFooterSection .Box
+  {
+    width: 50%;
+  }
+  .StandFlex-TheWholeFooterSection .FooterRight
+  {
+    margin-top: 40px;
+  }
+}
+
+
+@media (max-width:560px)
+{
+  footer
+  {
+    position: relative;
+  }
+  footer .StandFlex-TheWholeFooterSection .Box
+  {
+    width: 100%;
+    margin-top: 30px;
+  }
+  footer .StandFlex-TheWholeFooterSection .FooterMiddle
+  {
+    padding-left: 0;
+  }
+}
+/***** Footer End *****/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
